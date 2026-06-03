@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Narration Device</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+
+    <!--  glow section-->
+
+    <div id="glow-bg">
+        <div class="glow glow1"></div>
+        <div class="glow glow2"></div>
+        <div class="glow glow3"></div>su
+      </div>
+
+  <!-- Background div (visual layer used for effects, e.g. gradients or overlays) -->
+  <div id="bg"></div>
+
+
+
+  <!-- Top navigation bar / topbar -->
+  <header class="topbar">
+    <button class="topbar-left" id="menuToggle">⁂ MENU</button>
+    <div class="topbar-center">CASSANDRA</div>
+    <a class="topbar-right" href="mailto:ameliearundell@gmail.com?subject=Website%20Enquiry&body=Hi%20Amelie,%0D%0A%0D%0A">⁑ CONTACT</a>
+  </header>
+  
+  <!-- Mobile‑style menu overlay (hidden by default, toggled by JavaScript) -->
+  <div class="menu-overlay" id="menuOverlay">
+    <div class="menu-overlay-inner">
+      <button class="menu-close" id="menuClose">×</button>
+      <a href="#home">Home</a>
+      <a href="#narrate-time">Narrate Time</a>
+      <a href="#chamber-overview">Chamber Overview</a>
+      <a href="#mission">Mission</a>
+    </div>
+  </div>
+
+
+
+  <!-- Intro / loading screen section -->
+  <div id="loader">
+    <div class="loader-images">
+      <img class="loader-img active" src="heat.png" alt="Heat">
+      <img class="loader-img" src="flood.png" alt="Flood">
+      <img class="loader-img" src="pollution.png" alt="Pollution">
+      <img class="loader-img" src="storm.png" alt="Storm">
+    </div>
+  </div>
+
+
+
+  <!-- Main page container with scrollable panels -->
+  <main id="page">
+
+    <!-- First panel / hero section (home) -->
+    <section class="panel hero" id="home" data-color="#2062ff">
+
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p>
+            A weather narration device translating climate data into
+            <span id="rotatingWord">experience</span>
+          </p>
+        </div>
+    
+        <div class="video-grid">
+          <div class="video-tile"><video src="1.mp4" autoplay muted loop playsinline></video></div>
+          <div class="video-tile"><video src="2.mp4" autoplay muted loop playsinline></video></div>
+          <div class="video-tile"><video src="3.mp4" autoplay muted loop playsinline></video></div>
+          <div class="video-tile"><video src="4.mp4" autoplay muted loop playsinline></video></div>
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+
+    <!-- tzext section) -->
+    <section class="panel info-section" id="project-info" data-color="#2062ff">
+        <div class="info-inner">
+          <div class="info-main">
+            This project is a physical weather narration device that transforms historical climate data into a visual and sensory experience. By selecting two years, users can watch floods, heatwaves, pollution, and storms unfold through light, movement, water, and atmosphere, translating environmental data into a physical narrative over time.
+          </div>
+      
+          <div class="info-sub">
+            Aiming to make environmental change more visible, tangible, and emotionally engaging beyond screens and statistics.
+          </div>
+        </div>
+      </section>
+
+
+
+
+
+
+
+
+
+    <!-- Second panel / narration‑time wheel section -->
+    <section class="panel wheel-section" id="narrate-time" data-color="#ff407a">
+        <div class="wheel-heading" id="wheelHeading"></div>
+    
+      <div class="wheels-row">
+        <div class="wheel-wrapper">
+          <div class="wheel" id="wheelLeft"></div>
+        </div>
+    
+        <div class="wheel-wrapper">
+          <div class="wheel" id="wheelRight"></div>
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+
+
+    <!-- Third panel / chamber overview (spacer layout) -->
+   <!-- Third panel / chamber overview -->
+   <section class="panel stair-diagonal" id="chamber-overview" data-color="#ff6a30">
+    <div class="chamber-inner">
+      <div class="chamber-heading">Chamber Overview</div>
+  
+      <div class="chamber-gallery-outer">
+        <div class="chamber-gallery" id="chamberGallery">
+
+
+        <div class="chamber-item">
+  <img src="img1.jpg" alt="Image 1">
+  <div class="chamber-copy">
+    <div class="chamber-subtitle">POLLUTION</div>
+    <div class="chamber-text">This chamber narrates air pollution through accumulating mist and shifting atmospheric density. As vapour thickens and visibility decreases, the space becomes increasingly obscured, reflecting the gradual presence and buildup of polluted air over time.</div>
+  </div>
+</div>
+  
+<div class="chamber-item">
+    <img src="img2.jpg" alt="Image 2">
+    <div class="chamber-copy">
+      <div class="chamber-subtitle">HEAT </div>
+      <div class="chamber-text">This chamber narrates air pollution through accumulating mist and shifting atmospheric density. As vapour thickens and visibility decreases, the space becomes increasingly obscured, reflecting the gradual presence and buildup of polluted air over time.</div>
+    </div>
+  </div>
+  
+  <div class="chamber-item">
+    <img src="img3.jpg" alt="Image 3">
+    <div class="chamber-copy">
+      <div class="chamber-subtitle">FLOOD</div>
+      <div class="chamber-text">This chamber narrates air pollution through accumulating mist and shifting atmospheric density. As vapour thickens and visibility decreases, the space becomes increasingly obscured, reflecting the gradual presence and buildup of polluted air over time.</div>
+    </div>
+  </div>
+  
+  <div class="chamber-item">
+    <img src="img4.jpg" alt="Image 4">
+    <div class="chamber-copy">
+      <div class="chamber-subtitle">STORM</div>
+      <div class="chamber-text">This chamber narrates air pollution through accumulating mist and shifting atmospheric density. As vapour thickens and visibility decreases, the space becomes increasingly obscured, reflecting the gradual presence and buildup of polluted air over time.</div>
+    </div>
+  </div>
+
+
+
+        </div>
+      </div>
+    </div>
+  </section>
+  
+
+
+ <!-- foutht  panel -->
+ <section class="panel mission-section" id="mission" data-color="#d6ed3e">
+    <div class="mission-inner">
+      <div class="mission-heading">Mission</div>
+  
+      <div class="mission-text">
+        <p class="mission-sentence">This project is a physical weather narration device that transforms historical climate data into a visual and sensory experience.</p>
+        <p class="mission-sentence">By selecting two years, users can watch floods, heatwaves, pollution, and storms unfold through light, movement, water, and atmosphere, translating environmental data into a physical narrative over time.</p>
+        <p class="mission-sentence">It turns data into something that can be seen, felt, and experienced in space.</p>
+        <p class="mission-sentence">The device uses material changes to mirror environmental change.</p>
+        <p class="mission-sentence">Each weather state becomes a physical moment rather than a number on a chart.</p>
+        <p class="mission-sentence">The work asks viewers to slow down and look more closely at climate patterns.</p>
+        <p class="mission-sentence">It creates a tactile relationship between time and weather.</p>
+        <p class="mission-sentence">The project links scientific information with sensory perception.</p>
+        <p class="mission-sentence">It aims to make climate change more immediate and memorable.</p>
+        <p class="mission-sentence">Ultimately, the installation turns environmental data into a living narrative.</p>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+  <!-- Main JavaScript file (handles interactivity, animations, and state) -->
+  <script src="script.js"></script>
+
+</body>
+</html>
